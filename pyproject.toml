@@ -19,7 +19,7 @@ classifiers = [
 # Direct dependencies are pinned exactly; a hashed lock file is added with the image (M7).
 dependencies = [
   "python-telegram-bot[job-queue]==22.8",
-  "httpx==0.28.1",
+  "httpx==0.29.0",
   "pydantic==2.14.2",
   "pydantic-settings==2.16.2",
   "PyYAML==6.0.3",
